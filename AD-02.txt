@@ -1,0 +1,21 @@
+AD-02: Manage Workshop Employees
+
+
+User Story: As an admin, I want to create, update, and deactivate staff accounts, so that I can manage all workshop employees.
+
+
+Acceptance Criteria:
+
+The system must allow the admin to create staff accounts.
+
+The admin must be able to enter staff details such as name, email, phone number, address, and job designation.
+
+The system must prevent duplicate staff accounts using an already registered email.
+
+The admin must be able to update existing staff information.
+
+The admin must be able to deactivate staff accounts.
+
+Deactivated staff members must not be able to log in.
+
+Existing service and transaction records associated with deactivated staff must be preserved.
